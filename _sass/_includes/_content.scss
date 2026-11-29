@@ -328,3 +328,11 @@
 		height: 100%;
 	}
 }
+// Embeds Instagram : centrés dans la colonne (le style inline impose margin: 1px)
+.instagram-media {
+	display: block !important;
+	margin: 2rem auto !important;
+	max-width: 540px !important;
+	min-width: 0 !important;
+	width: 100% !important;
+}
